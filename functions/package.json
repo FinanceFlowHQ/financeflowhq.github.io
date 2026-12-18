@@ -1,0 +1,11 @@
+{
+  "name": "financeflow-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "dependencies": {
+    "firebase-admin": "^14.7.0",
+    "firebase-functions": "^7.4.1",
+    "plaid": "^52.2.0"
+  }
+}
